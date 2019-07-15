@@ -43,4 +43,6 @@
 5. 토픽 브랜치에 올린다.
 * (console 입력)--> git push origin (본인 브랜치)
 6. Pull Request 진행.
-* 웹에서 Github에 로그인->저장소->본인 브런치에서 Pull Request를 진행(*주의* 통합브랜치에서도 본인 브랜치와 동일한 곳인지 확인해야한다. ex) Master - gn71 ---- Sleve - gn71) 
+* 웹에서 Github에 로그인->저장소->본인 브런치에서 Pull Request를 진행(*주의* 통합브랜치에서도 본인 브랜치와 동일한 곳인지 확인해야한다. 
+
+ex) Master - gn71 ---- Sleve - gn71) 
